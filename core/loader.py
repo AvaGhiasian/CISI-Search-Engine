@@ -25,6 +25,3 @@ def load_documents(path):
         documents[doc_id] = text
 
     return documents
-
-
-print(load_documents('data/CISI.ALL'))
