@@ -6,11 +6,13 @@ from core.preprocessing import preprocess
 
 def compute_tf(tokens):
     counts = Counter(tokens)
-    total = len(tokens)
     tf = {}
 
     for term, freq in counts.items():
-        tf[term] = freq / total
+        if freq > 0:
+            tf[term] = 1 + math.log10(freq)
+        else:
+            tf[term] = 0
 
     return tf
 
@@ -32,7 +34,7 @@ def compute_idf(documents):
 
 
 def compute_tfidf(documents):
-    """ tfidf(t,d) = tf(t,d) * idf(t,d) """
+    """ tf-idf(t,d) = tf(t,d) * idf(t,d) """
     idf = compute_idf(documents)
     vectors = {}
 

@@ -13,10 +13,12 @@ def preprocess(text):
     text = re.sub(r'[^a-zA-Z\s]', ' ', text)
     tokens = word_tokenize(text)
 
-    tokens = [
-        lemmatizer.lemmatize(token)
-        for token in tokens
-        if token not in stop_words
-    ]
+    filtered_tokens = []
+    for token in tokens:
+        if token not in stop_words:
+            lemma = lemmatizer.lemmatize(token)
+            filtered_tokens.append(lemma)
+
+    tokens = filtered_tokens
 
     return tokens
