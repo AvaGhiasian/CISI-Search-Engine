@@ -1,0 +1,10 @@
+# PyCharm / IntelliJ IDEA
+.idea/
+
+# Python virtual environment
+.venv/
+venv/
+
+# Other files to ignore
+__pycache__/
+*.pyc
