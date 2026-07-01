@@ -145,5 +145,5 @@ streamlit run ui/streamlit_app.py
 I am interested in studying computer engineering at university.
 ```
 ---
-ّThis project was developed for the **Information Retrieval** course as part of my undergraduate studies.  
+This project was developed for the Information Retrieval course as part of my undergraduate studies.  
 It marks the final course project of my four-year Bachelor's journey in Software Engineering. 
