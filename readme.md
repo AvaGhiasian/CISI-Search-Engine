@@ -12,12 +12,6 @@ CISI is a classic information retrieval (IR) test collection used to develop and
 systems. Although small by modern standards, it remains a widely used educational and benchmarking dataset because it
 provides a complete corpus of documents, user queries, and known relevance judgments for evaluation.
 
-### Purpose
-
-The dataset was created from material collected by the Centre for Inventions and Scientific Information (CISI). Its goal
-is to support research on information retrieval by allowing researchers to measure how effectively a search system
-retrieves relevant documents for a given query.
-
 ### Dataset structure
 
 The standard CISI collection contains:
